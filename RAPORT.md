@@ -1,31 +1,9 @@
-## Eroarea 1
+﻿# Raport examen — Portal Civic
 
-- Pași de reproducere și date folosite
-- Rezultat observat
-- Rezultat așteptat
-- Fișier, componentă și cauză
-- Modificare efectuată
-- Retestare și rezultat
+## Erori identificate și corectate
+1. Ruta greșită în meniul de navigare (`src/App.jsx`) — schimbat `/ajutor` în `/ghid` (commit `c79c932`).
+2. Resetare incompletă a filtrelor (`src/Catalog.jsx`) — adăugat `setCategory('')` în `reset()` (commit `f2c2b2c`).
+3. Afișare taxă 0 în fișa serviciului (`src/Details.jsx`) — afișează `Gratuit` pentru `fee === 0` (commit `4e04eb8`).
 
-## Eroarea 2
-
-- Pași de reproducere și date folosite
-- Rezultat observat
-- Rezultat așteptat
-- Fișier, componentă și cauză
-- Modificare efectuată
-- Retestare și rezultat
-
-## Eroarea 3
-
-- Pași de reproducere și date folosite
-- Rezultat observat
-- Rezultat așteptat
-- Fișier, componentă și cauză
-- Modificare efectuată
-- Retestare și rezultat
-
-## Servicii favorite
-- Componente create sau modificate
-- Unde se păstrează starea și cum se actualizează
-- Teste efectuate și rezultate
+## Funcționalitate nouă: Favorite
+- Componentă `src/Favorites.jsx`, toggle în `src/ServiceCard.jsx`, contor `Favorite (n)` și ruta `/favorite` în `src/App.jsx`, persistate în `localStorage` (`civic_favorites`) (commit `67ef626`).
