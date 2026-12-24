@@ -14,7 +14,7 @@ export default function Catalog() {
   )
 
   function reset() {
-    setQuery('')
+    setQuery(''); setCategory('')
   }
 
   return <>
